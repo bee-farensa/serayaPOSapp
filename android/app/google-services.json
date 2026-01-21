@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "612662959082",
+    "project_id": "cafe-flow-1b84b",
+    "storage_bucket": "cafe-flow-1b84b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:612662959082:android:7b06cfaa173c873ec23093",
+        "android_client_info": {
+          "package_name": "com.example.kasir_kafe"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJPLgcVFXnx1zC04v84Kb2PmKDrsMvq0w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
